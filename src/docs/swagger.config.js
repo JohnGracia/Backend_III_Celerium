@@ -1,15 +1,15 @@
-import swaggerJSDoc from "swagger-jsdoc";
+import swaggerJsdoc from "swagger-jsdoc";
 
 const swaggerOptions = {
     definition: {
-        openapi: "3.0.1",
+        openapi: "3.0.0",
         info: {
             title: "AdoptMe API",
-            description: "Documentación del módulo Users",
             version: "1.0.0",
-        },
+            description: "Documentación completa de la API AdoptMe"
+        }
     },
-    apis: ["./src/docs/**/*.js"],
+    apis: ["./src/docs/*.js"] 
 };
 
-export const swaggerSpecs = swaggerJSDoc(swaggerOptions);
+export const specs = swaggerJsdoc(swaggerOptions);
